@@ -1,5 +1,7 @@
 # Twitch Plays w/ Gamepad
-![version 1.6.0](https://img.shields.io/badge/version-1.6.0-success) ![browsers Chrome | Firefox](https://img.shields.io/badge/browsers-Chrome_|_Firefox-blue) ![License MIT](https://img.shields.io/github/license/rayshader/twitch-plays-gamepad)
+![License MIT](https://img.shields.io/github/license/rayshader/twitch-plays-gamepad)
+![version 1.6.0](https://img.shields.io/badge/version-1.6.0-success)
+![browsers Chrome | Firefox](https://img.shields.io/badge/browsers-Chrome_|_Firefox-blue)
 
 Plugin sous la forme d'un script JavaScript à installer sur le navigateur.
 Permet d'utiliser une manette de console pour envoyer les commandes au chat 
@@ -28,7 +30,7 @@ simplement et rapidement.
 3. Utiliser les touches et les joysticks de votre manette pour automatiquement 
    écrire et envoyer la commande au chat.
 4. Maintenir une touche appuyée / le joystick dans une position pendant au 
-   moins 400ms permet de générer une commande longue (ajoute le `+` devant la 
+   moins 400ms permet de générer une longue commande (ajoute le `+` devant la 
    commande).
 
 Pour supprimer le plugin, il vous suffit d'actualiser la page (`F5`) ou de 
