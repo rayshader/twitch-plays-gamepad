@@ -103,7 +103,7 @@ export class GUI extends Component {
   }
 
   updateLastInput(input: string): void {
-    const $span: HTMLSpanElement = this.$lastInput.querySelector('span')!;
+    const $span: HTMLSpanElement = this.$lastInput.querySelector('span.value')!;
 
     $span.textContent = input;
   }

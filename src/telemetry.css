@@ -1,7 +1,7 @@
 #tbg3gp .telemetry {
     position: absolute;
     top: -2px;
-    left: 352px;
+    left: calc(364px + 8px);
     padding: 8px;
 
     background-color: #000610;
