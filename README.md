@@ -63,16 +63,16 @@ exporter les données via le bouton 💾.
 
 ## Development
 
-You need NPM (with Node.js) on your system.
+You need PNPM (with Node.js) on your system.
 
 1. Clone repository:
 > git clone https://github.com/rayshader/twitch-plays-gamepad.git
 
 2. Setup project:
-> npm install
+> pnpm install
 
 3. Build project (default is release mode):
-> npm run build
+> pnpm run build
 
 This will output a `plugin.js` which contains the entire codebase to copy/paste
 in browser's DevTools. This is the file to release to users.
@@ -83,4 +83,4 @@ to `true`.
 
 You can open [plugin.html](plugin.html) in your browser and run project with hot-reload 
 using:
-> npm run watch
+> pnpm run watch
