@@ -1,7 +1,7 @@
 {
   "name": "twitch-bg3-gamepad",
   "description": "A browser plugin to send chat commands using a gamepad on Twitch.",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "author": "Louis Poirier",
   "license": "AGPL-3.0-only",
   "main": "run.js",

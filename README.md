@@ -1,6 +1,6 @@
 # Twitch Plays w/ Gamepad
-![version 1.6.0](https://img.shields.io/badge/version-1.6.0-success)
 ![License AGPL v3.0](https://img.shields.io/github/license/rayshader/twitch-plays-gamepad)
+![version 1.6.1](https://img.shields.io/badge/version-1.6.1-success)
 ![browsers Chrome | Firefox](https://img.shields.io/badge/browsers-Chrome_|_Firefox-blue)
 
 Plugin sous la forme d'un script JavaScript à installer sur le navigateur.
