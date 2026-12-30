@@ -4,3 +4,4 @@
 node_modules
 plugin.js
 src/**/*-template.ts
+src/**/*.js
